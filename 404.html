@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Redirecting to nomoNet…</title>
+  <script>
+    (function () {
+      var p = window.location.pathname || "/";
+      var lower = p.toLowerCase();
+      if (lower === "/nomonet" || lower.indexOf("/nomonet/") === 0) {
+        var rest = p.slice(8) || "/";
+        if (rest.charAt(0) !== "/") rest = "/" + rest;
+        window.location.replace("/nomoNet" + rest + window.location.search + window.location.hash);
+        return;
+      }
+    })();
+  </script>
+  <meta http-equiv="refresh" content="2;url=https://heelgueta.github.io/nomoNet/" />
+</head>
+<body style="font-family:system-ui,sans-serif;padding:2rem;color:#334155;">
+  <p>Redirecting to <a href="https://heelgueta.github.io/nomoNet/">https://heelgueta.github.io/nomoNet/</a>…</p>
+</body>
+</html>
